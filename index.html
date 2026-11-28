@@ -223,7 +223,8 @@
     </div>
 </div>
 
-<a href="https://whatsapp.com." target="_blank" class="floating-wa">💬 Chat on WhatsApp</a>
+<button onclick="openWA('General Inquiry')" class="floating-wa" style="border:none; cursor:pointer;">💬 Chat on WhatsApp</button>
+
 
 <footer>
     <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
@@ -231,12 +232,15 @@
 </footer>
 
 <script>
-    var phone = "918200816762";
+    function goWhatsApp(messageText) {
+        var phone = "918200816762";
+        var url = "https:" + "//" + "://whatsapp.com" + "/send?phone=" + phone + "&text=" + encodeURIComponent(messageText);
+        window.top.location.href = url;
+    }
 
     function openWA(serviceName) {
         var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
-        var fullUrl = "https://whatsapp.com" + phone + "&text=" + encodeURIComponent(text);
-        window.location.href = fullUrl;
+        goWhatsApp(text);
     }
 
     function sendToWhatsApp() {
@@ -248,10 +252,10 @@
             return;
         }
         var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
-        var fullUrl = "https://whatsapp.com" + phone + "&text=" + encodeURIComponent(msg);
-        window.location.href = fullUrl;
+        goWhatsApp(msg);
     }
 </script>
+
 
 </body>
 </html>
