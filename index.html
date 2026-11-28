@@ -112,7 +112,7 @@
                         <li>Passport Size Photo</li>
                     </ul>
                 </div>
-                <a href="https://whatsapp.com." target="_blank" class="card-btn">Apply & Check Fee →</a>
+              <button onclick="openWA('Driving Licence')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
             </div>
             <div class="card">
                 <div>
@@ -124,7 +124,8 @@
                         <li>Active Mobile Number & Email</li>
                     </ul>
                 </div>
-             <a href="https://whatsapp.com." target="_blank" class="card-btn">Apply & Check Fee →</a>
+             <button onclick="openWA('PAN Card')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
+
             </div>
             <div class="card">
                 <div>
@@ -136,7 +137,7 @@
                         <li>Birth Certificate (for DOB update)</li>
                     </ul>
                 </div>
-             <a href="https://whatsapp.com." target="_blank" class="card-btn">Apply & Check Fee →</a>
+             <button onclick="openWA('Aadhaar Card')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
             </div>
             <div class="card">
                 <div>
@@ -149,7 +150,7 @@
                         <li>Birth Certificate / Voter ID</li>
                     </ul>
                 </div>
-             <a href="https://whatsapp.com." target="_blank" class="card-btn">Apply & Check Fee →</a>
+             <button onclick="openWA('Passport')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
             </div>
         </div>
 <div class="booking-grid" id="book-now">
@@ -197,14 +198,23 @@
         <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
         <p>📞 +91 8200816762 | ✉️ parmarhetvik1612@gmail.com | 📍 Rajkot, Gujarat, India</p>
     </footer>
-    <script>
+  <script>
+        var myPhone = "91" + "82008" + "16762";
+
+        function openWA(serviceName) {
+            var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
+            var url = "https://whatsapp.com" + myPhone + "&text=" + encodeURIComponent(text);
+            window.open(url, "_blank");
+        }
+
         function sendToWhatsApp() {
             var name = document.getElementById("custName").value.trim();
             var service = document.getElementById("custService").value;
             var city = document.getElementById("custCity").value.trim();
             if (!name) { alert("Please enter your name first."); return; }
-            var msg = "Hello Parmar Hetvik,%0A*New Digital Service Inquiry*%0A• Name: " + encodeURIComponent(name) + "%0A• Service: " + encodeURIComponent(service) + "%0A• Location: " + encodeURIComponent(city || "Not specified") + "%0APlease share total charges and steps.";
-           window.open("https://whatsapp.com" + msg, "_blank");
+            var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
+            var url = "https://whatsapp.com" + myPhone + "&text=" + encodeURIComponent(msg);
+            window.open(url, "_blank");
         }
     </script>
 </body>
