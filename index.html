@@ -229,15 +229,18 @@
 </footer>
 
 <script>
-    function goWhatsApp(messageText) {
-        var phone = "918200816762";
-        var url = "https:" + "//" + "://whatsapp.com" + "/send?phone=" + phone + "&text=" + encodeURIComponent(messageText);
-        window.top.location.href = url;
-    }
-
     function openWA(serviceName) {
+        var phone = "918200816762";
         var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
-        goWhatsApp(text);
+        var encoded = encodeURIComponent(text);
+        
+        // 1. Try opening the installed WhatsApp / WhatsApp Business app directly
+        window.location.href = "whatsapp://send?phone=" + phone + "&text=" + encoded;
+        
+        // 2. Fallback to web link after 800ms if WhatsApp app didn't open
+        setTimeout(function() {
+            window.location.href = "https://whatsapp.com" + phone + "&text=" + encoded;
+        }, 800);
     }
 
     function sendToWhatsApp() {
@@ -248,10 +251,17 @@
             alert("Please enter your name first.");
             return;
         }
+        var phone = "918200816762";
         var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
-        goWhatsApp(msg);
+        var encoded = encodeURIComponent(msg);
+        
+        window.location.href = "whatsapp://send?phone=" + phone + "&text=" + encoded;
+        setTimeout(function() {
+            window.location.href = "https://whatsapp.com" + phone + "&text=" + encoded;
+        }, 800);
     }
 </script>
+
 
 </body>
 </html>
