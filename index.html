@@ -197,26 +197,27 @@
     <footer>
         <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
         <p>📞 +91 8200816762 | ✉️ parmarhetvik1612@gmail.com | 📍 Rajkot, Gujarat, India</p>
-    </footer>
-  <script>
-        var p = "91" + "82008" + "16762";
-        var domain = "https://" + "web." + "whatsapp.com" + "/send";
+    </footer> <script>
+ var p = "918200816762";
 
-        function openWA(serviceName) {
-            var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
-            var fullUrl = domain + "?phone=" + p + "&text=" + encodeURIComponent(text);
-            window.open(fullUrl, "_blank");
-        }
+function openWA(serviceName) {
+    var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
+    var fullUrl = "https://wa.me" + p + "?text=" + encodeURIComponent(text);
+    window.open(fullUrl, "_blank");
+}
 
-        function sendToWhatsApp() {
-            var name = document.getElementById("custName").value.trim();
-            var service = document.getElementById("custService").value;
-            var city = document.getElementById("custCity").value.trim();
-            if (!name) { alert("Please enter your name first."); return; }
-            var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
-            var fullUrl = domain + "?phone=" + p + "&text=" + encodeURIComponent(msg);
-            window.open(fullUrl, "_blank");
-        }
+function sendToWhatsApp() {
+    var name = document.getElementById("custName").value.trim();
+    var service = document.getElementById("custService").value;
+    var city = document.getElementById("custCity").value.trim();
+    if (!name) {
+        alert("Please enter your name first.");
+        return;
+    }
+    var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
+    var fullUrl = "https://wa.me" + p + "?text=" + encodeURIComponent(msg);
+    window.open(fullUrl, "_blank");
+}
     </script>
 </body>
 </html>
