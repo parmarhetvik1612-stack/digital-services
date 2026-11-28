@@ -9,29 +9,35 @@
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
         html { scroll-behavior: smooth; }
         body { background-color: #f1f5f9; color: #0f172a; line-height: 1.6; }
+        
         nav { background: #0b1d36; padding: 14px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid #1e3a8a; }
         .logo { color: white; font-weight: 800; font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
         .logo span { color: #f59e0b; }
         .nav-links { display: flex; gap: 22px; align-items: center; }
         .nav-links a { color: #e2e8f0; text-decoration: none; font-size: 0.9rem; font-weight: 500; }
-        .nav-cta { background: #10b981; color: white !important; padding: 8px 18px; border-radius: 6px; font-weight: 600 !important; }
+        .nav-cta { background: #10b981; color: white !important; padding: 8px 18px; border-radius: 6px; font-weight: 600 !important; border: none; cursor: pointer; }
+        
         header { background: radial-gradient(circle at top right, #1e3a8a, #0b1d36 65%); color: white; text-align: center; padding: 65px 20px 80px; }
         .badge { display: inline-block; background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.5); padding: 6px 18px; border-radius: 50px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
         header h1 { font-size: 2.55rem; font-weight: 800; margin-bottom: 12px; line-height: 1.2; max-width: 850px; margin-left: auto; margin-right: auto; }
         header p.tagline { color: #cbd5e1; font-size: 1.08rem; margin-bottom: 28px; max-width: 680px; margin-left: auto; margin-right: auto; }
+        
         .action-buttons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
         .btn { display: inline-flex; align-items: center; gap: 8px; color: white; padding: 13px 28px; text-decoration: none; font-weight: 700; border-radius: 10px; font-size: 0.98rem; transition: 0.25s; border: none; cursor: pointer; }
         .btn-whatsapp { background: linear-gradient(135deg, #10b981, #059669); }
         .btn-call { background: linear-gradient(135deg, #f59e0b, #d97706); color: #0f172a; }
+        
         .trust-bar { max-width: 1180px; margin: -36px auto 40px; background: white; border-radius: 14px; padding: 20px 25px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0; }
         .trust-item { display: flex; align-items: center; gap: 12px; }
         .trust-icon { font-size: 1.5rem; background: #f0fdf4; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 10px; }
         .trust-item h4 { font-size: 0.9rem; color: #0f172a; font-weight: 700; }
         .trust-item p { font-size: 0.78rem; color: #64748b; }
+        
         .container { max-width: 1280px; margin: 35px auto; padding: 0 20px; }
         .section-header { text-align: center; margin-bottom: 30px; }
         .section-header span { color: #059669; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
         .section-header h2 { font-size: 2rem; color: #0f172a; font-weight: 800; margin-top: 4px; }
+        
         .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
         .card { background: white; border-radius: 16px; padding: 22px 18px; box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05); border: 1px solid #e2e8f0; border-top: 5px solid #0f2544; border-bottom: 5px solid #10b981; transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
         .card:hover { transform: translateY(-6px); box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12); border-top-color: #f59e0b; }
@@ -42,8 +48,9 @@
         .card ul { list-style-type: none; margin-bottom: 18px; }
         .card ul li { margin-bottom: 8px; padding-left: 18px; position: relative; font-size: 0.86rem; color: #334155; font-weight: 500; }
         .card ul li::before { content: "✓"; color: #10b981; font-weight: 800; position: absolute; left: 0; }
-        .card-btn { display: block; text-align: center; background-color: #0f2544; color: white; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 0.86rem; transition: 0.2s; }
+        .card-btn { display: block; width: 100%; text-align: center; background-color: #0f2544; color: white; text-decoration: none; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 0.86rem; transition: 0.2s; border: none; cursor: pointer; }
         .card-btn:hover { background-color: #10b981; }
+        
         .booking-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; margin-top: 50px; }
         .form-box, .faq-box { background: white; border-radius: 16px; padding: 28px; box-shadow: 0 6px 25px rgba(15, 23, 42, 0.06); border: 1px solid #e2e8f0; }
         .form-box h3, .faq-box h3 { font-size: 1.35rem; color: #0f172a; margin-bottom: 6px; font-weight: 800; }
@@ -51,174 +58,200 @@
         .form-group { margin-bottom: 14px; }
         .form-group label { display: block; font-size: 0.84rem; font-weight: 600; color: #334155; margin-bottom: 5px; }
         .form-group input, .form-group select { width: 100%; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.94rem; outline: none; }
+        
         .faq-item { border-bottom: 1px solid #e2e8f0; padding: 12px 0; }
         .faq-item:last-child { border-bottom: none; }
         .faq-q { font-size: 0.95rem; color: #0f2544; font-weight: 700; }
         .faq-a { font-size: 0.86rem; color: #475569; margin-top: 6px; }
+        
         .floating-wa { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 0.94rem; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45); z-index: 1000; }
+        
         footer { background-color: #071324; color: #cbd5e1; text-align: center; padding: 30px 20px; margin-top: 55px; border-top: 4px solid #10b981; }
         footer strong { color: white; }
         footer p { margin-bottom: 5px; font-size: 0.88rem; }
-        @media (max-width: 980px) { .grid, .trust-bar { grid-template-columns: repeat(2, 1fr); } .booking-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
-        @media (max-width: 550px) { .grid, .trust-bar { grid-template-columns: 1fr; } header h1 { font-size: 1.8rem; } .btn { width: 100%; justify-content: center; } }
+        
+        @media (max-width: 980px) {
+            .grid, .trust-bar { grid-template-columns: repeat(2, 1fr); }
+            .booking-grid { grid-template-columns: 1fr; }
+            .nav-links a { display: none; }
+        }
+        @media (max-width: 550px) {
+            .grid, .trust-bar { grid-template-columns: 1fr; }
+            header h1 { font-size: 1.8rem; }
+            .btn { width: 100%; justify-content: center; }
+        }
     </style>
 </head>
-<body>
-    <nav>
-        <div class="logo">
-          <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
-    <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F2544" stroke="#F59E0B" stroke-width="2.5"/>
-    <text x="8" y="27" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="900" font-size="19">P</text>
-    <text x="20" y="27" fill="#10B981" font-family="Arial, sans-serif" font-weight="900" font-size="19">H</text>
-</svg>
-            PARMAR <span>HETVIK</span>
-        </div>
-        <div class="nav-links">
-            <a href="#services">Required Documents</a>
-            <a href="#book-now">Apply Online</a>
-            <a href="#book-now">FAQs</a>
-           <button onclick="openWA('General Inquiry')" class="nav-cta" style="border:none; cursor:pointer;">WhatsApp Now</button>
-        </div>
-    </nav>
-<header>
-        <div class="badge">Authorized Digital Document & E-Services Center</div>
-        <h1>Fast & Reliable Online Document Filing Services</h1>
-        <p class="tagline">Skip long queues and complicated government portals. Get accurate online applications for Driving Licence, PAN Card, Aadhaar Card, and Passport at transparent service charges.</p>
-        <div class="action-buttons">
-            <a href="#book-now" class="btn btn-whatsapp">📝 Book Service Online</a>
-            <a href="tel:+918200816762" class="btn btn-call">📞 Call: +91 8200816762</a>
-        </div>
-    </header>
-    <div class="container">
-        <div class="trust-bar">
-            <div class="trust-item"><div class="trust-icon">🔒</div><div><h4>100% Data Privacy</h4><p>Safe document handling</p></div></div>
-            <div class="trust-item"><div class="trust-icon">⚡</div><div><h4>Same-Day Filing</h4><p>Quick portal submission</p></div></div>
-            <div class="trust-item"><div class="trust-icon">💰</div><div><h4>Clear Service Fees</h4><p>Transparent upfront pricing</p></div></div>
-            <div class="trust-item"><div class="trust-icon">🧾</div><div><h4>Official Receipts</h4><p>Sent directly on WhatsApp</p></div></div>
-        </div>
-        <div class="section-header" id="services">
-            <span>Complete Digital Seva Catalog</span>
-            <h2>Documents Required for Services</h2>
-        </div>
-        <div class="grid">
-            <div class="card">
-                <div>
-                    <div class="card-top"><span class="card-icon">🚗</span><span class="tag-paid">LL / PERMANENT</span></div>
-                    <h3>DRIVING LICENCE</h3>
-                    <ul>
-                        <li>Aadhaar Card</li>
-                        <li>Birth Proof (10th Marksheet / Birth Cert.)</li>
-                        <li>Blood Group Report</li>
-                        <li>Passport Size Photo</li>
-                    </ul>
-                </div>
-              <button onclick="openWA('Driving Licence')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
-            </div>
-            <div class="card">
-                <div>
-                    <div class="card-top"><span class="card-icon">💳</span><span class="tag-paid">NEW / CORRECTION</span></div>
-                    <h3>PAN CARD</h3>
-                    <ul>
-                        <li>Aadhaar Card</li>
-                        <li>2 Passport Size Photos</li>
-                        <li>Active Mobile Number & Email</li>
-                    </ul>
-                </div>
-             <button onclick="openWA('PAN Card')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
 
+<body>
+
+<nav>
+    <div class="logo">
+        <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+            <rect x="2" y="2" width="36" height="36" rx="9" fill="#0F2544" stroke="#F59E0B" stroke-width="2.5"/>
+            <text x="8" y="27" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="900" font-size="19">P</text>
+            <text x="20" y="27" fill="#10B981" font-family="Arial, sans-serif" font-weight="900" font-size="19">H</text>
+        </svg>
+        PARMAR <span>HETVIK</span>
+    </div>
+    <div class="nav-links">
+        <a href="#services">Required Documents</a>
+        <a href="#book-now">Apply Online</a>
+        <a href="#faqs">FAQs</a>
+        <button onclick="openWA('General Inquiry')" class="nav-cta">WhatsApp Now</button>
+    </div>
+</nav>
+
+<header>
+    <div class="badge">Authorized Digital Document & E-Services Center</div>
+    <h1>Fast & Reliable Online Document Filing Services</h1>
+    <p class="tagline">Skip long queues and complicated government portals. Get accurate online applications for Driving Licence, PAN Card, Aadhaar Card, and Passport at transparent service charges.</p>
+    <div class="action-buttons">
+        <a href="#book-now" class="btn btn-whatsapp">📝 Book Service Online</a>
+        <a href="tel:+918200816762" class="btn btn-call">📞 Call: +91 8200816762</a>
+    </div>
+</header>
+
+<div class="container">
+    <div class="trust-bar">
+        <div class="trust-item"><div class="trust-icon">🔒</div><div><h4>100% Data Privacy</h4><p>Safe document handling</p></div></div>
+        <div class="trust-item"><div class="trust-icon">⚡</div><div><h4>Same-Day Filing</h4><p>Quick portal submission</p></div></div>
+        <div class="trust-item"><div class="trust-icon">💰</div><div><h4>Clear Service Fees</h4><p>Transparent upfront pricing</p></div></div>
+        <div class="trust-item"><div class="trust-icon">🧾</div><div><h4>Official Receipts</h4><p>Sent directly on WhatsApp</p></div></div>
+    </div>
+
+    <div class="section-header" id="services">
+        <span>Complete Digital Seva Catalog</span>
+        <h2>Documents Required for Services</h2>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <div>
+                <div class="card-top"><span class="card-icon">🚗</span><span class="tag-paid">LL / PERMANENT</span></div>
+                <h3>DRIVING LICENCE</h3>
+                <ul>
+                    <li>Aadhaar Card</li>
+                    <li>Birth Proof (10th Marksheet / Birth Cert.)</li>
+                    <li>Blood Group Report</li>
+                    <li>Passport Size Photo</li>
+                </ul>
             </div>
-            <div class="card">
-                <div>
-                    <div class="card-top"><span class="card-icon">🪪</span><span class="tag-paid">UPDATE / PVC</span></div>
-                    <h3>AADHAAR CARD</h3>
-                    <ul>
-                        <li>Proof of Identity (PAN / Voter ID)</li>
-                        <li>Proof of Address (Electricity / Water Bill)</li>
-                        <li>Birth Certificate (for DOB update)</li>
-                    </ul>
-                </div>
-             <button onclick="openWA('Aadhaar Card')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
-            </div>
-            <div class="card">
-                <div>
-                    <div class="card-top"><span class="card-icon">🛂</span><span class="tag-paid">FRESH / RE-ISSUE</span></div>
-                    <h3>PASSPORT</h3>
-                    <ul>
-                        <li>Aadhaar Card</li>
-                        <li>PAN Card</li>
-                        <li>10th Marksheet (for ECNR)</li>
-                        <li>Birth Certificate / Voter ID</li>
-                    </ul>
-                </div>
-             <button onclick="openWA('Passport')" class="card-btn" style="width:100%; border:none; cursor:pointer;">Apply & Check Fee →</button>
-            </div>
+            <button onclick="openWA('Driving Licence')" class="card-btn">Apply & Check Fee →</button>
         </div>
-<div class="booking-grid" id="book-now">
-            <div class="form-box">
-                <h3>Instant Service Inquiry</h3>
-                <p>Select your required document service below to send a direct booking request on WhatsApp.</p>
-                <div class="form-group">
-                    <label>Your Full Name</label>
-                    <input type="text" id="custName" placeholder="Enter your full name">
-                </div>
-                <div class="form-group">
-                    <label>Select Document / Service</label>
-                    <select id="custService">
-                        <option value="Driving Licence Service">Driving Licence (Learning / Permanent)</option>
-                        <option value="PAN Card Service">PAN Card (New / Correction)</option>
-                        <option value="Aadhaar Card Service">Aadhaar Card (Update / PVC)</option>
-                        <option value="Passport Assistance">Passport (Fresh / Re-issue)</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label>City / Village</label>
-                    <input type="text" id="custCity" placeholder="e.g. Rajkot">
-                </div>
-                <button onclick="sendToWhatsApp()" class="btn btn-whatsapp" style="width:100%; justify-content:center;">💬 Send Request on WhatsApp</button>
+
+        <div class="card">
+            <div>
+                <div class="card-top"><span class="card-icon">💳</span><span class="tag-paid">NEW / CORRECTION</span></div>
+                <h3>PAN CARD</h3>
+                <ul>
+                    <li>Aadhaar Card</li>
+                    <li>2 Passport Size Photos</li>
+                    <li>Active Mobile Number & Email</li>
+                </ul>
             </div>
-            <div class="faq-box">
-                <h3>Frequently Asked Questions</h3>
-                <div class="faq-item">
-                    <div class="faq-q"><span>How much are your service charges?</span></div>
-                    <div class="faq-a">Charges include the official government portal fee plus a nominal service charge. Click "Apply & Check Fee" on any card to get the exact rate before starting.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-q"><span>Can I send documents on WhatsApp from home?</span></div>
-                    <div class="faq-a">Yes! Simply send clear photos or PDFs of your required documents on WhatsApp (+91 8200816762) and we will file your application online.</div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-q"><span>Are my personal documents safe?</span></div>
-                    <div class="faq-a">100% safe. Your Aadhaar, PAN, and certificates are used strictly to process your official application and are never shared with anyone.</div>
-                </div>
+            <button onclick="openWA('PAN Card')" class="card-btn">Apply & Check Fee →</button>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-top"><span class="card-icon">🪪</span><span class="tag-paid">UPDATE / PVC</span></div>
+                <h3>AADHAAR CARD</h3>
+                <ul>
+                    <li>Proof of Identity (PAN / Voter ID)</li>
+                    <li>Proof of Address (Electricity / Water Bill)</li>
+                    <li>Birth Certificate (for DOB update)</li>
+                </ul>
+            </div>
+            <button onclick="openWA('Aadhaar Card')" class="card-btn">Apply & Check Fee →</button>
+        </div>
+
+        <div class="card">
+            <div>
+                <div class="card-top"><span class="card-icon">🛂</span><span class="tag-paid">FRESH / RE-ISSUE</span></div>
+                <h3>PASSPORT</h3>
+                <ul>
+                    <li>Aadhaar Card</li>
+                    <li>PAN Card</li>
+                    <li>10th Marksheet (for ECNR)</li>
+                    <li>Birth Certificate / Voter ID</li>
+                </ul>
+            </div>
+            <button onclick="openWA('Passport')" class="card-btn">Apply & Check Fee →</button>
+        </div>
+    </div>
+
+    <div class="booking-grid" id="book-now">
+        <div class="form-box">
+            <h3>Instant Service Inquiry</h3>
+            <p>Select your required document service below to send a direct booking request on WhatsApp.</p>
+            <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" id="custName" placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label>Select Document / Service</label>
+                <select id="custService">
+                    <option value="Driving Licence Service">Driving Licence (Learning / Permanent)</option>
+                    <option value="PAN Card Service">PAN Card (New / Correction)</option>
+                    <option value="Aadhaar Card Service">Aadhaar Card (Update / PVC)</option>
+                    <option value="Passport Assistance">Passport (Fresh / Re-issue)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>City / Village</label>
+                <input type="text" id="custCity" placeholder="e.g. Rajkot">
+            </div>
+            <button onclick="sendToWhatsApp()" class="btn btn-whatsapp" style="width:100%; justify-content:center;">💬 Send Request on WhatsApp</button>
+        </div>
+
+        <div class="faq-box" id="faqs">
+            <h3>Frequently Asked Questions</h3>
+            <div class="faq-item">
+                <div class="faq-q"><span>How much are your service charges?</span></div>
+                <div class="faq-a">Charges include the official government portal fee plus a nominal service charge. Click "Apply & Check Fee" on any card to get the exact rate before starting.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q"><span>Can I send documents on WhatsApp from home?</span></div>
+                <div class="faq-a">Yes! Simply send clear photos or PDFs of your required documents on WhatsApp (+91 8200816762) and we will file your application online.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q"><span>Are my personal documents safe?</span></div>
+                <div class="faq-a">100% safe. Your Aadhaar, PAN, and certificates are used strictly to process your official application and are never shared with anyone.</div>
             </div>
         </div>
     </div>
- <a href="https://wa.me." target="_blank" class="floating-wa">💬 Chat on WhatsApp</a>
+</div>
 
-    <footer>
-        <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
-        <p>📞 +91 8200816762 | ✉️ parmarhetvik1612@gmail.com | 📍 Rajkot, Gujarat, India</p>
-    </footer> <script>
- var p = "918200816762";
+<a href="https://wa.me." target="_blank" class="floating-wa">💬 Chat on WhatsApp</a>
 
-function openWA(serviceName) {
-    var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
-    var fullUrl = "https://wa.me" + p + "?text=" + encodeURIComponent(text);
-    window.open(fullUrl, "_blank");
-}
+<footer>
+    <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
+    <p>📞 +91 8200816762 | ✉️ parmarhetvik1612@gmail.com | 📍 Rajkot, Gujarat, India</p>
+</footer>
 
-function sendToWhatsApp() {
-    var name = document.getElementById("custName").value.trim();
-    var service = document.getElementById("custService").value;
-    var city = document.getElementById("custCity").value.trim();
-    if (!name) {
-        alert("Please enter your name first.");
-        return;
+<script>
+    var phone = "918200816762";
+
+    function openWA(serviceName) {
+        var text = "Hello Hetvik, I want to apply for " + serviceName + ". Please share charges.";
+        var fullUrl = "https://wa.me" + phone + "?text=" + encodeURIComponent(text);
+        window.open(fullUrl, "_blank");
     }
-    var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
-    var fullUrl = "https://wa.me" + p + "?text=" + encodeURIComponent(msg);
-    window.open(fullUrl, "_blank");
-}
-    </script>
+
+    function sendToWhatsApp() {
+        var name = document.getElementById("custName").value.trim();
+        var service = document.getElementById("custService").value;
+        var city = document.getElementById("custCity").value.trim();
+        if (!name) {
+            alert("Please enter your name first.");
+            return;
+        }
+        var msg = "Hello Parmar Hetvik,\n*New Digital Service Inquiry*\n• Name: " + name + "\n• Service: " + service + "\n• Location: " + (city || "Rajkot") + "\nPlease share total charges and steps.";
+        var fullUrl = "https://wa.me" + phone + "?text=" + encodeURIComponent(msg);
+        window.open(fullUrl, "_blank");
+    }
+</script>
+
 </body>
 </html>
