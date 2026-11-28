@@ -64,7 +64,7 @@
         .faq-q { font-size: 0.95rem; color: #0f2544; font-weight: 700; }
         .faq-a { font-size: 0.86rem; color: #475569; margin-top: 6px; }
         
-        .floating-wa { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 0.94rem; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45); z-index: 1000; }
+        .floating-wa { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 0.94rem; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45); z-index: 1000; border: none; cursor: pointer; }
         
         footer { background-color: #071324; color: #cbd5e1; text-align: center; padding: 30px 20px; margin-top: 55px; border-top: 4px solid #10b981; }
         footer strong { color: white; }
@@ -82,7 +82,6 @@
         }
     </style>
 </head>
-
 <body>
 
 <nav>
@@ -180,7 +179,6 @@
             <button onclick="openWA('Passport')" class="card-btn">Apply & Check Fee →</button>
         </div>
     </div>
-
     <div class="booking-grid" id="book-now">
         <div class="form-box">
             <h3>Instant Service Inquiry</h3>
@@ -223,8 +221,7 @@
     </div>
 </div>
 
-<button onclick="openWA('General Inquiry')" class="floating-wa" style="border:none; cursor:pointer;">💬 Chat on WhatsApp</button>
-
+<button onclick="openWA('General Inquiry')" class="floating-wa">💬 Chat on WhatsApp</button>
 
 <footer>
     <p><strong>PARMAR HETVIK</strong> • Authorized Digital Document & E-Services Center</p>
@@ -256,7 +253,5 @@
     }
 </script>
 
-
 </body>
 </html>
-
